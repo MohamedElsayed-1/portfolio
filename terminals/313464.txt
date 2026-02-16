@@ -1,0 +1,20 @@
+---
+pid: 29116
+cwd: "C:\\Users\\LOQ"
+command: "cd \"C:\\Users\\LOQ\\.cursor\\projects\\C-Users-LOQ-AppData-Local-Temp-23694247-c8bc-493d-ac70-07fe2294c745\" && npx -y serve -l 3333"
+started_at: 2026-02-16T20:54:01.731Z
+running_for_seconds: 0     
+---
+At C:\Users\LOQ\AppData\Local\Temp\ps-script-ff3d47c6-7045-4f89-8f90-7cebdf177dd5.ps1:7 char:104
++ ... Q-AppData-Local-Temp-23694247-c8bc-493d-ac70-07fe2294c745" && npx -y  ...
++                                                                ~~
+The token '&&' is not a valid statement separator in this version.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : InvalidEndOfLine
+ 
+
+---
+exit_code: 1
+elapsed_ms: 1084
+ended_at: 2026-02-16T20:54:02.815Z
+---
